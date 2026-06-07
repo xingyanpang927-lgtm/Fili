@@ -28,12 +28,6 @@ __pycache__/
 03_Materials/**/*.pdf
 03_Materials/**/*.mov
 03_Materials/**/*.mp4
-*.JPG
-*.JPEG
-*.PNG
-*.HEIC
-*.DNG
-*.MOV
 
 # Templates (large / personal — ship a clean sample separately if desired)
 01_Template/*.indd
@@ -60,3 +54,9 @@ Icon
 
 # Finder icon sidecar written by NSWorkspace
 Icon
+
+# All image/media variants inside Materials (case-insensitive catch-all)
+Fili_Basic/03_Materials/**
+Fili_Ollama/03_Materials/**
+Fili_Claude/03_Materials/**
+!**/03_Materials/**/.gitkeep
