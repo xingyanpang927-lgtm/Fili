@@ -1,0 +1,33 @@
+{
+    "slots": {
+        "Slot_A": "Project A",
+        "Slot_B": "Project B",
+        "Slot_C": "Project C"
+    },
+    "active_slot": "Slot_A",
+    "target_slot": "Slot_A",
+    "brain_context": "",
+    "template": {
+        "path": "",
+        "capacity_map": {
+            "4": 3,
+            "5": 9,
+            "6": 6,
+            "7": 3,
+            "8": 1,
+            "9": 4,
+            "10": 3,
+            "11": 8
+        },
+        "roles": {
+            "4": "feature",
+            "5": "grid",
+            "6": "grid",
+            "7": "feature",
+            "8": "hero",
+            "9": "feature",
+            "10": "feature",
+            "11": "grid"
+        }
+    }
+}
