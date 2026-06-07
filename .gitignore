@@ -51,6 +51,7 @@ Icon
 # Template .indd files (personal, large — see placeholder text file instead)
 **/*.indd
 **/*.indt
+# .idml is XML-based and safe to track
 
 # Finder icon sidecar written by NSWorkspace
 Icon
